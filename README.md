@@ -20,7 +20,7 @@ The earlier 0.13.2 update is retained in the changelog as historical documentati
 
 ## Device documentation
 
-- **[Bridge](https://beerbelgio.github.io/b4-m4l/bridge/#help)** — connects Ableton Live to INDEX HTML, its first supported ecosystem. The guide covers **Bridge 1.3 (testing)**.
+- **[Bridge](https://beerbelgio.github.io/b4-m4l/bridge/#help)** — connects Ableton Live to INDEX HTML, its first supported ecosystem. The guide covers **Bridge 1.3 (testing)**, updated for the December 2026 M5 compatibility-preflight and Project Resources checkpoints. Current Intel and broader portability checks remain pending; FX API v2 / Mirror is future work.
 - **[CONSEQUENCE OF TIME](https://beerbelgio.github.io/b4-m4l/consequence-of-time/#help)** — an audio/time-responsive modulation device. The public HELP and version history cover the **0.1.7 REV14 private testing candidate**, preserving the musical engines and interface documented in the **0.1.6.5 illustrated baseline**. Scoped M5 checks passed; four Intel smoke tests were reported PASS by the owner, without independent Intel instrumentation or authorization to distribute the device.
 
 **Both devices are currently in testing; neither is offered for public download through this site.** Documentation and device release status are separate.

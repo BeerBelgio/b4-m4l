@@ -14,18 +14,35 @@
   "versionHistory": [
     {
       "version": "1.3",
-      "date": "2026-10-22",
+      "date": "2026-12-10",
       "title": "Testing milestones",
       "changes": [
         "Bridge is the product name; INDEX HTML is its first supported ecosystem. These milestones describe development, not an available public release."
       ],
       "milestones": [
         {
+          "date": "2026-12-10",
+          "title": "Project Resources — M5 Testing",
+          "changes": [
+            "Confirmed tool revisions are archived with the Ableton project; installation in the general library and LOAD activation remain separate.",
+            "Download from the live catalogue was tested in Live on M5. Changed-content UPDATE and concurrent UPDATE ALL were checked at component level.",
+            "Portability was checked for Cellular Field on L2 between two isolated installations on the same M5, after manual device relinking. First native Save from an unnamed Set, broader portability and current Intel qualification remain pending."
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Compatibility preflight — M5 Testing",
+          "changes": [
+            "Completed the scoped compatibility review and accepted non-destructive LOAD preflight on M5 Testing. Pending or rejected candidates preserve the active tool and Live state; with RENDER off, activation waits for manual RENDER opening.",
+            "FX API v2 remains to be qualified; Mirror is a planned pilot, not an implemented feature. Distribution rights remain unresolved."
+          ]
+        },
+        {
           "date": "2026-10-22",
           "title": "Complete-folder packaging and scoped M5 checks",
           "changes": [
             "Embedded the five existing native UI modules and consolidated the testing layout as Bridge.amxd plus Support, preserving controls and behaviour.",
-            "Scoped M5 checks covered loading and relocation, rendering, MIDI, mapping, automation, recall, browser lifecycle and HELP launch. Intel acceptance, redistribution clearance and final public-guide review remain pending."
+            "Scoped M5 checks covered loading and relocation, rendering, MIDI, mapping, automation, recall, browser lifecycle and HELP launch. At this October checkpoint, Intel acceptance, redistribution clearance and final public-guide review were still pending."
           ]
         },
         {
@@ -34,7 +51,7 @@
           "title": "Testing preparation",
           "changes": [
             "Improved isolation and cleanup of the live Chromium window, with a complete-folder testing package.",
-            "A Live/LFO Remote-unmapping limitation after Set recall remains documented as a known limitation, not a Bridge fix. Independent Intel acceptance is pending."
+            "A Live/LFO Remote-unmapping limitation after Set recall remains documented as a known limitation, not a Bridge fix. Independent Intel acceptance was pending at this checkpoint."
           ]
         },
         {
@@ -138,5 +155,5 @@
       ]
     }
   ],
-  "documentationNote": "This guide describes Bridge 1.3, including the complete-folder testing package checked on Apple M5 on 22 October 2026. The existing 1.3 interface illustrations are retained. Independent Intel acceptance, redistribution clearance and device-side validation of this updated guide are still pending."
+  "documentationNote": "Bridge 1.3 Testing guide updated for the December 2026 M5 compatibility preflight and Project Resources checkpoints. The existing interface illustrations and legacy manifest build reference are retained for compatibility; they do not identify a new device release. Current Intel qualification, broader portability and redistribution clearance remain pending. No public device download."
 }

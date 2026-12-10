@@ -2,6 +2,10 @@
 
 Changes to the **public documentation website** are recorded here. Device software versions and their development histories are managed independently.
 
+## Post-0.13.3 maintenance — 2026-12-10 (no new release)
+
+- Aligned the Bridge 1.3 Testing HELP with the December M5 checkpoints: non-destructive LOAD preflight, separate library installation and activation, archived project revisions, scoped portability and remaining limits. Updated English and Italian guide text and corresponding DE/ES/FR translation entries, device version history and compatible manifest mirrors. FX API v2 / Mirror remains future work; no device download, redistribution clearance or new website release is implied.
+
 ## Post-0.13.3 maintenance — 2026-11-16 to 2026-11-20 (no new release)
 
 - **2026-11-16 · [PR #3](https://github.com/BeerBelgio/b4-m4l/pull/3) MERGED:** added Open Graph/Twitter metadata to homepage, Bridge, CONSEQUENCE OF TIME and Privacy, with two 1200×630 social preview PNGs. Actual LinkedIn preview rendering was not independently verified.
