@@ -2,11 +2,15 @@
 
 **Documentation, changelogs and support for BeerBelgio Max for Live devices, in a patch-inspired environment.**
 
-**[Visit B4~M4L](https://beerbelgio.github.io/b4-m4l/)**
+[Visit B4~M4L](https://beerbelgio.github.io/b4-m4l/)
 
-B4~M4L is the documentation home for Max for Live devices developed by BeerBelgio. It brings together guides, compatibility notes, version information and support resources in an interactive website inspired by the visual language of Max patchers.
+B4~M4L is the place to discover the devices, understand how they work and consult their guides and version histories. The website is inspired by the visual language of Max patchers. It does not host or distribute the device source code.
 
-The site is not a device host or a distribution platform: each device is developed independently, and downloads or purchases, when available, are handled through their respective external product pages.
+## Explore the site
+
+On desktop, use EDIT to move and resize the objects in the patch. LOCK keeps the composition in place; RESET restores the default layout. Layout changes are kept for the current browser-tab session. Smaller screens use a fixed responsive layout. HELP is available in English and Italian, with automatic German, Spanish and French translations subject to editorial review. The general site is in English.
+
+The website has its own [releases](https://github.com/BeerBelgio/b4-m4l/releases) and [changelog](CHANGELOG.md). Documentation updates do not automatically create a new website release or make a device FINAL.
 
 ## Current website — 0.13.3 FINAL
 
@@ -25,35 +29,21 @@ The earlier 0.13.2 update is retained in the changelog as historical documentati
 
 **Both devices are currently in testing; neither is offered for public download through this site.** Documentation and device release status are separate.
 
-## Explore the site
+<details>
+<summary>Technical information</summary>
 
-On desktop, the homepage behaves like a small patch: objects can be moved and resized in EDIT mode, connected visually by animated patch cords. LOCK fixes the composition; RESET restores its default layout. Layout changes are stored for the current browser-tab session. Smaller screens use a fixed responsive presentation.
+The repository is a self-contained static GitHub Pages site under /b4-m4l/, using native HTML, CSS, JavaScript and local fonts without third-party runtime libraries or a build step. Keep its folder structure intact; .nojekyll disables Jekyll processing. The [sitemap](https://beerbelgio.github.io/b4-m4l/sitemap.xml) covers the project pages; the HUB coordinates indexing across projects.
 
-Only HELP content is translated; the general website and device presentation remain in English. HELP content is available in English and Italian, with automatic German, Spanish and French translations provided for convenience and subject to editorial review.
+</details>
 
-## Related projects
+## Related projects and support
 
-- [BeerBelgio — personal hub](https://beerbelgio.github.io/)
-- [INDEX HTML](https://beerbelgio.github.io/index-html/)
-- [BeerBelgio on maxforlive.com](https://maxforlive.com/profile/user/BeerBelgio)
-- [BeerBelgio on Ko-fi](https://ko-fi.com/beerbelgio)
+[BeerBelgio HUB](https://beerbelgio.github.io/) · [INDEX HTML](https://beerbelgio.github.io/index-html/) · [maxforlive.com](https://maxforlive.com/profile/user/BeerBelgio) · [Ko-fi](https://ko-fi.com/beerbelgio)
 
-## Project and deployment
+Questions and feedback: [matteo.sonodgtl@gmail.com](mailto:matteo.sonodgtl@gmail.com).
 
-This repository contains the **public, self-contained static website**, not the Max for Live device source code or internal development reports.
+## Rights
 
-It is hosted via GitHub Pages under `/b4-m4l/`. HTML, CSS, JavaScript, graphics and locally hosted fonts are served directly without third-party runtime libraries or a build step. Keep the folder structure intact when deploying. The `.nojekyll` file disables GitHub Pages' Jekyll processing.
+The fonts in assets/fonts/ retain their SIL Open Font Licenses (OFL.txt). Those licenses do not cover the entire site, artwork or device software. All rights not otherwise licensed are reserved. See [LICENSE](LICENSE.md) for the applicable website terms.
 
-The project-specific [sitemap](https://beerbelgio.github.io/b4-m4l/sitemap.xml) covers its public pages. The main BeerBelgio hub coordinates indexing across related projects.
-
-The fonts included in `assets/fonts/` retain their own SIL Open Font Licenses (`OFL.txt`); those licenses do not imply a license for the entire website or artwork. All rights not otherwise licensed are reserved.
-
-## Support
-
-For questions, feedback or reporting a problem: [matteo.sonodgtl@gmail.com](mailto:matteo.sonodgtl@gmail.com).
-
-For changes to the public website, see [CHANGELOG.md](CHANGELOG.md).
-
----
-
-© 2026 BeerBelgio · *Fun is a serious thing.*
+BeerBelgio · Fun is a serious thing.
