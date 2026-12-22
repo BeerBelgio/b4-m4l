@@ -12,13 +12,13 @@ On desktop, use EDIT to move and resize the objects in the patch. LOCK keeps the
 
 The website has its own [releases](https://github.com/BeerBelgio/b4-m4l/releases) and [changelog](CHANGELOG.md). Documentation updates do not automatically create a new website release or make a device FINAL.
 
-## Current website — 0.13.3 FINAL
+## Current website — 0.13.4 maintenance release preparation
 
 **0.13.3 was approved as the website's FINAL baseline on 23 October 2026**, after merge to `main`, a successful GitHub Pages deployment and owner verification of the updated Bridge HELP. This PATCH release refines the Bridge title, UNMAP troubleshooting, mobile documentation layout, scrollable version histories and language-request action without changing the approved Max-style behavior.
 
 The GitHub Release and tag `0.13.3` were published on 23 October 2026 and identify the approved FINAL website baseline. This website release does **not** make either documented Max for Live device FINAL or authorize its public distribution.
 
-Post-release documentation, Open Graph and navigation maintenance is recorded below in the changelog. These changes are deployed on `main` but do **not** constitute a new GitHub Release or change the `0.13.3` FINAL tag.
+The documented post-0.13.3 maintenance (HELP, Open Graph, navigation and rights/README alignment) is consolidated in source revision 0.13.4. Publication is a separate owner action after Pages verification; the 0.13.3 tag remains unchanged. See the [changelog](CHANGELOG.md) and [published releases](https://github.com/BeerBelgio/b4-m4l/releases).
 
 The earlier 0.13.2 update is retained in the changelog as historical documentation.
 
