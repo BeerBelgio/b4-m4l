@@ -2,6 +2,12 @@
 
 Changes to the **public documentation website** are recorded here. Device software versions and their development histories are managed independently.
 
+## 0.13.4 — Documentation and maintenance consolidation (22 December 2026; release preparation)
+
+- Consolidates previously deployed Open Graph, navigation and public HELP maintenance after 0.13.3, including December Bridge Project Resources/preflight documentation and accepted COT testing guidance.
+- Includes README and rights alignment from Shiny Cleanup #14. No device build, technical contract, site runtime or artwork change in this release-preparation PR.
+- Website PATCH only; no device FINAL, public download or redistribution permission. The historical 0.13.3 FINAL tag is unchanged; publication of 0.13.4 remains a distinct owner action after Pages verification.
+
 ## Post-0.13.3 maintenance — 2026-12-10 (no new release)
 
 - Aligned the Bridge 1.3 Testing HELP with the December M5 checkpoints: non-destructive LOAD preflight, separate library installation and activation, archived project revisions, scoped portability and remaining limits. Updated English and Italian guide text and corresponding DE/ES/FR translation entries, device version history and compatible manifest mirrors. FX API v2 / Mirror remains future work; no device download, redistribution clearance or new website release is implied.
