@@ -2,6 +2,11 @@
 
 Changes to the **public documentation website** are recorded here. Device software versions and their development histories are managed independently.
 
+## Post-0.13.4 maintenance — 1 January 2027 (ATTR-009 r2; governance procedure only)
+
+- Retires the unenrolled `MC01 source attribution candidate` caller (`.github/workflows/mc01-attribution.yml`): it was a candidate bootstrap with no source enrollment, no active receipt, credit or consumer, and is superseded for commit-identity verification by the hosted DES `attribution / authorized identity` gate.
+- Preserves the historical `.des/MC01-NOTICE.md`, `.des/attribution/mandates/` declarations and `commits-frontier.json`; the separate release receipt template remains unchanged. No website content, device documentation, release, Pages configuration or rights are changed.
+
 ## 0.13.4 — Documentation and maintenance consolidation (22 December 2026; release preparation)
 
 - Consolidates previously deployed Open Graph, navigation and public HELP maintenance after 0.13.3, including December Bridge Project Resources/preflight documentation and accepted COT testing guidance.
